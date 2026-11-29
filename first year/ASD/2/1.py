@@ -55,6 +55,4 @@ def main():
     else:
         print("в данной матрице седловых точек нет.")
 
-
-if __name__ == "__main__":
-    main()
+main()
