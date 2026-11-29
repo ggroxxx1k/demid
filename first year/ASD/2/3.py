@@ -122,6 +122,4 @@ def main():
 
     print_jaccard_matrix(students)
 
-
-if __name__ == "__main__":
-    main()
+main()
